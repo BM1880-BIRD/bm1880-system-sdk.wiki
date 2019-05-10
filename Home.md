@@ -1,32 +1,32 @@
 [INTRODUCTION](wiki/INTRODUCTION)
 
-[GET STARTED]()
+[GET STARTED](wiki/GET STARTED)
 * [Neural Network Stick]()
 * [Edge Developer Board]()
 * [Neural Network Module]()
 
-[BMNNSDK INTRODUCTION]()  
+[BMNNSDK INTRODUCTION](wiki/BMNNSDK INTRODUCTION)  
 * [Overview]()
 * [Framework]()
 * [Installation]()
 * [Function Testing]()
 * [Programming with BMNNSDK]()
 
-[FRAMEWORKS]()
+[FRAMEWORKS](wiki/FRAMEWORKS)
 * [Caffe]()
 
-[TOOLKIT]()
+[TOOLKIT](wiki/TOOLKIT)
 * [BMNet Compiler]()
 
-[BMNNSDK APIS]()
+[BMNNSDK APIS](wiki/BMNNSDK APIS)
 * [Headers]()
 * [Data Structure]()
 * [BM Runtime Library]()
 * [BMNNSDK API v1]()
 
-[SUPPORT]()
+[SUPPORT](wiki/SUPPORT)
 * [User Forum]()
 
-[EXAMPLES]()
+[EXAMPLES](wiki/EXAMPLES)
 * [Face detection and recognition]()
 * [Object classification]()
