@@ -1,17 +1,3 @@
-**目录**
-
-
-
-[TOC]
-
-https://github.com/BM1880-BIRD/bm1880-system-sdk/wiki#introduction
-
-<div STYLE="page-break-after: always;"></div>
-
-
-
-
-
 # INTRODUCTION
 
 ## Overview
