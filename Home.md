@@ -1,11 +1,11 @@
 [INTRODUCTION](wiki/INTRODUCTION)
 
-[GET STARTED](wiki/GET STARTED)
+[GET STARTED](wiki/GET-STARTED)
 * [Neural Network Stick]()
 * [Edge Developer Board]()
 * [Neural Network Module]()
 
-[BMNNSDK INTRODUCTION](wiki/BMNNSDK INTRODUCTION)  
+[BMNNSDK INTRODUCTION](wiki/BMNNSDK-INTRODUCTION)  
 * [Overview]()
 * [Framework]()
 * [Installation]()
@@ -18,7 +18,7 @@
 [TOOLKIT](wiki/TOOLKIT)
 * [BMNet Compiler]()
 
-[BMNNSDK APIS](wiki/BMNNSDK APIS)
+[BMNNSDK APIS](wiki/BMNNSDK-APIS)
 * [Headers]()
 * [Data Structure]()
 * [BM Runtime Library]()
